@@ -3,7 +3,7 @@
 
  Business Plus: is collection of Software programs used by any companies to integrate  and coordinate information in every of the business .
 
-1- Web Business Plus :ERP SoHlution 
+1- Web Business Plus :ERP Solution.
 
 2- Restaurant Management
 
